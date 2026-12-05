@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#102d43">
+<meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a22" media="(prefers-color-scheme: dark)">
 <meta name="description" content="سكاي جيت للاستشارات التربوية — الكويت. معلومات الشركة، دعم تطبيقاتنا، وسياسة خصوصية لومي.">
 <title>سكاي جيت | SKY GATE — الكويت</title>
 <style>
-  :root{color-scheme:light;--ink:#132f43;--muted:#607482;--paper:#f5f2eb;--surface:#fffefa;--line:#dce3df;--teal:#146d68;--gold:#d4a85b;--safe:env(safe-area-inset-right,0px)}
+  :root{color-scheme:light dark;--ink:#132f43;--muted:#607482;--paper:#f5f2eb;--surface:#fffefa;--line:#dce3df;--teal:#146d68;--gold:#d4a85b;--safe:env(safe-area-inset-right,0px)}
   *{box-sizing:border-box}
   html{background:var(--paper);scroll-behavior:smooth}
   body{margin:0;min-height:100svh;color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"SF Arabic",system-ui,sans-serif;background:radial-gradient(ellipse at 10% 0%,#e8efe9 0,transparent 38rem),var(--paper)}
@@ -37,6 +38,7 @@
   .card h3{margin:14px 0 6px;font-size:21px;line-height:1.35}.card p{max-width:420px;margin:0 0 22px;color:var(--muted);font-size:14px}
   .card-action{display:inline-flex;align-items:center;gap:8px;margin-top:auto;color:var(--teal);font-size:13px;font-weight:750}.card-action svg{width:16px;height:16px;transition:transform .2s}.card:hover .card-action svg{transform:translateX(-3px)}
   .card-art{position:absolute;inset:auto 6px 6px auto;width:110px;height:110px;color:#146d680d;pointer-events:none}.card-art svg{width:100%;height:100%}
+  .cards>.card:last-child:nth-child(odd){grid-column:1/-1}
   .footer{display:flex;justify-content:space-between;gap:20px;padding:24px 2px 4px;margin-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer p{margin:0}.footer a{color:var(--teal);font-weight:650;text-decoration-thickness:1px;text-underline-offset:3px}
   .en{direction:ltr;text-align:left;font-size:11px;letter-spacing:.07em}
   @media (min-width:760px) and (max-width:1000px) and (min-height:520px) and (orientation:landscape){
@@ -44,6 +46,7 @@
   }
   @media (max-width:600px){.frame{padding-inline:18px}.masthead{padding-bottom:18px}.hero{grid-template-columns:1fr;padding-block:42px 30px}.hero-aside{display:none}.hero h1{font-size:clamp(2.35rem,12vw,3.5rem)}.section-head{display:block}.section-head p{margin-top:5px}.cards{grid-template-columns:1fr}.card{min-height:190px}.footer{display:grid;grid-template-columns:1fr;gap:5px}.en{text-align:right;direction:rtl}}
   @media (max-width:360px){.frame{padding-inline:14px}.locale{padding:7px 10px}.brand{gap:9px}.brand-mark{width:40px;height:40px}.card{padding:19px;border-radius:20px}}
+  @media (prefers-color-scheme:dark){:root{--ink:#eef1ee;--muted:#a3b1ba;--paper:#0f1a22;--surface:#16232d;--line:#26363f;--teal:#6cc3b6;--gold:#d9b06a}body{background:radial-gradient(ellipse at 10% 0%,#16303a 0,transparent 38rem),var(--paper)}.brand-mark,.orbit-core{background:#1f4a5e}.locale{background:#ffffff0d}.hero-aside{border-color:var(--line);background:linear-gradient(145deg,#16232d,#132a33)}.orbit{background:radial-gradient(circle at 35% 30%,#2a4650 0 4%,#1d3a40 5% 22%,#3f6e66 23% 24%,#14222b 25% 54%,#6cc3b6 55% 57%,#14222b 58% 72%,#d9b06a 73% 74%,#16232d 75%)}.card-tag{background:#1d3a3c}.card:hover{border-color:#3f6e66}.card-art{color:#6cc3b612}}
   @media (prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
@@ -80,6 +83,11 @@
           <span class="card-tag">Lumi Wonderland</span><h3>سياسة الخصوصية</h3><p>اقرأ كيف تحافظ لعبة لومي على خصوصية الأطفال وبياناتهم.</p>
           <span class="card-action">عرض سياسة لومي <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="card-art" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M50 13 78 24v22c0 20-12 33-28 41-16-8-28-21-28-41V24l28-11Z" stroke="currentColor" stroke-width="5"/><path d="m37 50 9 9 19-21" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a class="card" href="./haris/" aria-label="سياسة الخصوصية — حارس ون Haris One">
+          <span class="card-tag">Haris One</span><h3>سياسة الخصوصية</h3><p>اقرأ سياسة خصوصية تطبيق حارس ون.</p>
+          <span class="card-action">عرض سياسة حارس <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="card-art" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M50 13 78 24v22c0 20-12 33-28 41-16-8-28-21-28-41V24l28-11Z" stroke="currentColor" stroke-width="5"/><circle cx="50" cy="48" r="9" stroke="currentColor" stroke-width="5"/></svg></span>
         </a>
       </div>
     </section>
