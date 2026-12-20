@@ -6,7 +6,16 @@
 <meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1a22" media="(prefers-color-scheme: dark)">
 <meta name="description" content="سكاي جيت للاستشارات التربوية — الكويت. معلومات الشركة، دعم تطبيقاتنا، وسياسة خصوصية لومي.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="سكاي جيت · SKY GATE">
+<meta property="og:title" content="سكاي جيت | SKY GATE — الكويت">
+<meta property="og:description" content="شركة سكاي جيت للاستشارات التربوية. الدعم وسياسات خصوصية تطبيقاتنا.">
+<meta property="og:url" content="https://profalfailakawi.github.io/skygate-legal/">
+<meta property="og:locale" content="ar_KW">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://profalfailakawi.github.io/skygate-legal/">
 <title>سكاي جيت | SKY GATE — الكويت</title>
+<script>try{var t=localStorage.getItem("sg-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <style>
   :root{color-scheme:light dark;--ink:#132f43;--muted:#607482;--paper:#f5f2eb;--surface:#fffefa;--line:#dce3df;--teal:#146d68;--gold:#d4a85b;--safe:env(safe-area-inset-right,0px)}
   *{box-sizing:border-box}
@@ -19,6 +28,8 @@
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
   .brand-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:15px;background:var(--ink);color:#f9f4e8;font:700 17px/1 Georgia,serif;letter-spacing:-.04em;box-shadow:0 8px 20px #102d4320}
   .brand-name{display:grid;line-height:1.25}.brand-name strong{font-size:15px}.brand-name span{font-size:11px;letter-spacing:.14em;color:var(--muted);direction:ltr;text-align:right}
+  button.locale{font:inherit;font-size:13px;font-weight:650;color:inherit;cursor:pointer}
+  .masthead-end{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
   .locale{border:1px solid var(--line);border-radius:99px;background:#ffffff9c;padding:8px 13px;text-decoration:none;font-size:13px;font-weight:650;white-space:nowrap}
   .hero{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(210px,.85fr);gap:clamp(24px,6vw,80px);align-items:center;padding:clamp(42px,8vw,94px) clamp(6px,2vw,24px) clamp(36px,6vw,68px);overflow:hidden}
   .hero:after{content:"";position:absolute;inset:auto -80px -180px auto;width:420px;aspect-ratio:1;border:1px solid #146d681b;border-radius:50%;box-shadow:0 0 0 28px #146d6808,0 0 0 58px #146d6806;pointer-events:none}
@@ -44,10 +55,12 @@
   @media (min-width:760px) and (max-width:1000px) and (min-height:520px) and (orientation:landscape){
     .site{max-width:950px}.hero{grid-template-columns:minmax(0,1fr) minmax(190px,.55fr);padding-block:38px 30px;gap:36px}.hero-aside{width:min(100%,225px);padding:16px}.orbit-core{width:74px;height:74px}.cards{grid-template-columns:1fr 1fr}.card{min-height:190px}.hero h1{font-size:clamp(2.3rem,4.4vw,3.4rem)}
   }
-  @media (max-width:600px){.frame{padding-inline:18px}.masthead{padding-bottom:18px}.hero{grid-template-columns:1fr;padding-block:42px 30px}.hero-aside{display:none}.hero h1{font-size:clamp(2.35rem,12vw,3.5rem)}.section-head{display:block}.section-head p{margin-top:5px}.cards{grid-template-columns:1fr}.card{min-height:190px}.footer{display:grid;grid-template-columns:1fr;gap:5px}.en{text-align:right;direction:rtl}}
+  @media (max-width:600px){.frame{padding-inline:18px}.masthead{padding-bottom:18px}.hero{grid-template-columns:1fr;padding-block:42px 30px}.hero-aside{width:min(100%,200px);padding:16px;margin-top:6px}.orbit-core{width:64px;height:64px;font-size:21px;border-radius:20px}.hero h1{font-size:clamp(2.35rem,12vw,3.5rem)}.section-head{display:block}.section-head p{margin-top:5px}.cards{grid-template-columns:1fr}.card{min-height:190px}.footer{display:grid;grid-template-columns:1fr;gap:5px}.en{text-align:right;direction:rtl}}
   @media (max-width:360px){.frame{padding-inline:14px}.locale{padding:7px 10px}.brand{gap:9px}.brand-mark{width:40px;height:40px}.card{padding:19px;border-radius:20px}}
-  @media (prefers-color-scheme:dark){:root{--ink:#eef1ee;--muted:#a3b1ba;--paper:#0f1a22;--surface:#16232d;--line:#26363f;--teal:#6cc3b6;--gold:#d9b06a}body{background:radial-gradient(ellipse at 10% 0%,#16303a 0,transparent 38rem),var(--paper)}.brand-mark,.orbit-core{background:#1f4a5e}.locale{background:#ffffff0d}.hero-aside{border-color:var(--line);background:linear-gradient(145deg,#16232d,#132a33)}.orbit{background:radial-gradient(circle at 35% 30%,#2a4650 0 4%,#1d3a40 5% 22%,#3f6e66 23% 24%,#14222b 25% 54%,#6cc3b6 55% 57%,#14222b 58% 72%,#d9b06a 73% 74%,#16232d 75%)}.card-tag{background:#1d3a3c}.card:hover{border-color:#3f6e66}.card-art{color:#6cc3b612}}
+  @media (prefers-color-scheme:dark){html:not([data-theme=light]){--ink:#eef1ee;--muted:#a3b1ba;--paper:#0f1a22;--surface:#16232d;--line:#26363f;--teal:#6cc3b6;--gold:#d9b06a}html:not([data-theme=light]) body{background:radial-gradient(ellipse at 10% 0%,#16303a 0,transparent 38rem),var(--paper)}html:not([data-theme=light]) .brand-mark,html:not([data-theme=light]) .orbit-core{background:#1f4a5e}html:not([data-theme=light]) .locale{background:#ffffff0d}html:not([data-theme=light]) .hero-aside{border-color:var(--line);background:linear-gradient(145deg,#16232d,#132a33)}html:not([data-theme=light]) .orbit{background:radial-gradient(circle at 35% 30%,#2a4650 0 4%,#1d3a40 5% 22%,#3f6e66 23% 24%,#14222b 25% 54%,#6cc3b6 55% 57%,#14222b 58% 72%,#d9b06a 73% 74%,#16232d 75%)}html:not([data-theme=light]) .card-tag{background:#1d3a3c}html:not([data-theme=light]) .card:hover{border-color:#3f6e66}html:not([data-theme=light]) .card-art{color:#6cc3b612}}html[data-theme=dark]{--ink:#eef1ee;--muted:#a3b1ba;--paper:#0f1a22;--surface:#16232d;--line:#26363f;--teal:#6cc3b6;--gold:#d9b06a}html[data-theme=dark] body{background:radial-gradient(ellipse at 10% 0%,#16303a 0,transparent 38rem),var(--paper)}html[data-theme=dark] .brand-mark,html[data-theme=dark] .orbit-core{background:#1f4a5e}html[data-theme=dark] .locale{background:#ffffff0d}html[data-theme=dark] .hero-aside{border-color:var(--line);background:linear-gradient(145deg,#16232d,#132a33)}html[data-theme=dark] .orbit{background:radial-gradient(circle at 35% 30%,#2a4650 0 4%,#1d3a40 5% 22%,#3f6e66 23% 24%,#14222b 25% 54%,#6cc3b6 55% 57%,#14222b 58% 72%,#d9b06a 73% 74%,#16232d 75%)}html[data-theme=dark] .card-tag{background:#1d3a3c}html[data-theme=dark] .card:hover{border-color:#3f6e66}html[data-theme=dark] .card-art{color:#6cc3b612}
   @media (prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  html[data-theme=light]{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
+  .theme{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:2px;gap:2px}.theme button{font:inherit;font-size:12px;font-weight:650;line-height:1;padding:7px 10px;min-height:30px;border:0;border-radius:99px;background:transparent;color:var(--muted);cursor:pointer}.theme button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.theme button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -57,14 +70,14 @@
       <span class="brand-mark" aria-hidden="true">SG</span>
       <span class="brand-name"><strong>سكاي جيت</strong><span>SKY GATE · KUWAIT</span></span>
     </a>
-    <a class="locale" href="#english" aria-label="English information">English ↓</a>
+    <div class="masthead-end"><div class="theme" role="group" aria-label="المظهر"><button type="button" data-t="auto">تلقائي</button><button type="button" data-t="light">نهاري</button><button type="button" data-t="dark">ليلي</button></div><button type="button" class="locale" id="lang" aria-label="Switch language">English</button></div>
   </header>
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <div class="eyebrow">شركة كويتية · تعليم واستشارات</div>
-        <h1 id="hero-title">أفكار تنمو.<br>وأثرٌ يبقى.</h1>
-        <p class="intro">شركة سكاي جيت للاستشارات التربوية. نبني خبرات تعليمية هادفة، ونطوّر أدوات رقمية تراعي الإنسان وتضع التعلّم في قلب التجربة.</p>
+        <div class="eyebrow" data-en="Kuwaiti company · education and consulting">شركة كويتية · تعليم واستشارات</div>
+        <h1 id="hero-title" data-en="Ideas that grow.<br>Impact that stays.">أفكار تنمو.<br>وأثرٌ يبقى.</h1>
+        <p class="intro" data-en="SKY GATE is an educational consulting company. We build purposeful learning experiences and digital tools that respect people and put learning at the heart of the experience.">شركة سكاي جيت للاستشارات التربوية. نبني خبرات تعليمية هادفة، ونطوّر أدوات رقمية تراعي الإنسان وتضع التعلّم في قلب التجربة.</p>
       </div>
       <aside class="hero-aside" aria-label="هوية سكاي جيت">
         <div class="orbit"><span class="orbit-core">SG</span></div>
@@ -72,31 +85,33 @@
       </aside>
     </section>
     <section aria-labelledby="resources-title">
-      <div class="section-head"><h2 id="resources-title">معلومات وخدمات</h2><p>روابط مباشرة للدعم والمعلومات الرسمية عن منتجاتنا.</p></div>
+      <div class="section-head"><h2 id="resources-title" data-en="Information and services">معلومات وخدمات</h2><p data-en="Direct links to support and official information about our products.">روابط مباشرة للدعم والمعلومات الرسمية عن منتجاتنا.</p></div>
       <div class="cards">
         <a class="card" href="./support/" aria-label="الدعم الفني — تواصل مع سكاي جيت">
-          <span class="card-tag">نحن هنا لمساعدتك</span><h3>الدعم الفني</h3><p>تواصل معنا بخصوص تطبيقاتنا أو أرسل سؤالك لفريق سكاي جيت.</p>
-          <span class="card-action">راسل فريق الدعم <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="card-tag" data-en="We are here to help">نحن هنا لمساعدتك</span><h3 data-en="Support">الدعم الفني</h3><p data-en="Contact us about our apps or send your question to the SKY GATE team.">تواصل معنا بخصوص تطبيقاتنا أو أرسل سؤالك لفريق سكاي جيت.</p>
+          <span class="card-action"><span data-en="Email the support team">راسل فريق الدعم</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="card-art" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M22 28a30 30 0 0 1 55 0M18 43a38 38 0 0 1 63 0M34 56a19 19 0 0 1 29 0M48 70h4" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span>
         </a>
         <a class="card" href="./lumi/" aria-label="سياسة الخصوصية — لومي Lumi Wonderland">
-          <span class="card-tag">Lumi Wonderland</span><h3>سياسة الخصوصية</h3><p>اقرأ كيف تحافظ لعبة لومي على خصوصية الأطفال وبياناتهم.</p>
-          <span class="card-action">عرض سياسة لومي <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="card-tag">Lumi Wonderland · لعبة أطفال</span><h3 data-en="Lumi privacy policy">خصوصية لومي</h3><p data-en="Read how the Lumi game protects children and their data.">اقرأ كيف تحافظ لعبة لومي على خصوصية الأطفال وبياناتهم.</p>
+          <span class="card-action"><span data-en="View the Lumi policy">عرض سياسة لومي</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="card-art" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M50 13 78 24v22c0 20-12 33-28 41-16-8-28-21-28-41V24l28-11Z" stroke="currentColor" stroke-width="5"/><path d="m37 50 9 9 19-21" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
         <a class="card" href="./haris/" aria-label="سياسة الخصوصية — حارس ون Haris One">
-          <span class="card-tag">Haris One</span><h3>سياسة الخصوصية</h3><p>اقرأ سياسة خصوصية تطبيق حارس ون.</p>
-          <span class="card-action">عرض سياسة حارس <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="card-tag">Haris One · تطبيق مالي تجريبي</span><h3 data-en="Haris One privacy policy">خصوصية حارس ون</h3><p data-en="Read the privacy policy of the Haris One app.">اقرأ سياسة خصوصية تطبيق حارس ون.</p>
+          <span class="card-action"><span data-en="View the Haris policy">عرض سياسة حارس</span> <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6 6m-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="card-art" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M50 13 78 24v22c0 20-12 33-28 41-16-8-28-21-28-41V24l28-11Z" stroke="currentColor" stroke-width="5"/><circle cx="50" cy="48" r="9" stroke="currentColor" stroke-width="5"/></svg></span>
         </a>
       </div>
     </section>
   </main>
   <footer class="footer">
-    <p><strong>شركة سكاي جيت للاستشارات التربوية</strong> · دولة الكويت</p>
+    <p data-en-html="&lt;strong&gt;SKY GATE Educational Consulting Company&lt;/strong&gt; · Kuwait"><strong>شركة سكاي جيت للاستشارات التربوية</strong> · دولة الكويت</p>
     <p><a href="mailto:info@skygateeducation.com">info@skygateeducation.com</a></p>
     <p class="en" id="english" lang="en">SKY GATE EDUCATIONAL CONSULTING COMPANY · KUWAIT</p>
   </footer>
 </div></div>
+<script>(function(){var d=document.documentElement,bs=document.querySelectorAll(".theme button");function cur(){try{var t=localStorage.getItem("sg-theme");return t==="light"||t==="dark"?t:"auto"}catch(e){return"auto"}}function show(){var c=cur();for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-t")===c?"true":"false")}for(var i=0;i<bs.length;i++)bs[i].addEventListener("click",function(){var t=this.getAttribute("data-t");try{if(t==="auto")localStorage.removeItem("sg-theme");else localStorage.setItem("sg-theme",t)}catch(e){}if(t==="auto")d.removeAttribute("data-theme");else d.setAttribute("data-theme",t);show()});show()})()</script>
+<script>(function(){var d=document.documentElement,b=document.getElementById("lang"),els=document.querySelectorAll("[data-en],[data-en-html]"),ar=[];for(var i=0;i<els.length;i++)ar.push(els[i].innerHTML);function set(l){for(var i=0;i<els.length;i++){var e=els[i];if(l==="en"){e.innerHTML=e.hasAttribute("data-en-html")?e.getAttribute("data-en-html"):e.getAttribute("data-en")}else e.innerHTML=ar[i]}d.lang=l;d.dir=l==="en"?"ltr":"rtl";b.textContent=l==="en"?"العربية":"English";try{localStorage.setItem("sg-lang",l)}catch(e){}}b.addEventListener("click",function(){set(d.lang==="en"?"ar":"en")});try{if(localStorage.getItem("sg-lang")==="en")set("en")}catch(e){}})()</script>
 </body>
 </html>
