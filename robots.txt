@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /skygate-legal/haris/
-Disallow: /skygate-legal/lumi/
-Sitemap: https://profalfailakawi.github.io/skygate-legal/sitemap.xml
+Disallow: /haris/
+Disallow: /lumi/
+Sitemap: https://legal.skygateeducation.com/sitemap.xml
