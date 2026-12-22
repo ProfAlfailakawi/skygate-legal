@@ -105,7 +105,8 @@ motion: { transition: ".2s ease", properties: "transform, box-shadow, border-col
 
 **ترويسة الرئيسية** `.masthead` (`index.html:18`): داخل التدفّق (غير لاصقة)، حدّ سفلي `--line`، حشوة `8px 2px 26px`.
 علامة `.brand-mark` 44×44px بزوايا 15px وخلفية `--ink` وظلّ `0 8px 20px #102d4320`؛ بجانبها الاسم 15px وسطرٌ
-لاتيني 11px بتباعد `.14em`. في الطرف حبّة `.locale` «English ↓»: 99px، حدّ `--line`، 13px/650.
+لاتيني 11px بتباعد `.14em`. في الطرف منتقي المظهر `.theme` وحبّة `.locale` «English»: 99px، حدّ `--line`، 13px/650.
+على الجوال (≤ 480px) ينزلان معاً إلى سطر ثانٍ. أزرار المظهر بارتفاع 30px مرئياً ومساحة لمس 44px (`:after`).
 
 **الشريط اللاصق** `.bar` (الصفحات الفرعية): **الزجاج الوحيد في المشروع، ووصفته الواحدة:**
 
@@ -117,7 +118,7 @@ border-bottom: 1px solid var(--line);
 padding: max(10px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) 10px max(18px, env(safe-area-inset-left));
 ```
 
-فيه العلامة 32×32px بزوايا 10px + الاسم 14px/700، وزرّ `.back` (ارتفاع أدنى 44px، `--teal`، 15px/600، سهم 18px).
+فيه العلامة 32×32px بزوايا 10px + الاسم 14px/700 في سطر واحد دائماً (≤ 380px يبقى من زرّ الرجوع سهمه)، وزرّ `.back` (ارتفاع أدنى 44px، `--teal`، 15px/600، سهم 18px).
 
 **البطاقة** `.card` (الرئيسية، رابطٌ كامل): `--surface`، حدّ `--line`، زوايا 24px، ارتفاع أدنى 215px، حشوة
 `clamp(20px, 3vw, 31px)`، ظلّ `0 10px 30px #102d4308`. التمرير: `translateY(-3px)` وحدّ `#a5c7bb`.
