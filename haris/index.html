@@ -23,7 +23,7 @@
   body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.85 -apple-system,BlinkMacSystemFont,"SF Arabic",system-ui,sans-serif;-webkit-text-size-adjust:100%}
   a{color:var(--teal);font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}
   .bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(10px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 10px max(18px,env(safe-area-inset-left));background:color-mix(in srgb,var(--paper) 82%,transparent);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
-  .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:700}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;white-space:nowrap}
   .brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#132f43;color:#f9f4e8;font:700 13px/1 Georgia,serif}
   .back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;color:var(--teal);text-decoration:none;font-size:15px;font-weight:600}
   .back svg{width:18px;height:18px}
@@ -35,10 +35,12 @@
   small,.muted{color:var(--muted);font-size:14px}
   main>h1>span{direction:ltr;unicode-bidi:isolate;color:var(--muted);font-weight:600}
   .en{direction:ltr;text-align:left;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line)}
+  @media (max-width:430px){.bar{gap:8px;padding-inline:max(14px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-right))}}
+  @media (max-width:380px){.back{justify-content:center;min-width:44px;gap:0;font-size:0}}
   @media (max-width:600px){main>h1>span{display:block;font-size:.72em;margin-top:.2rem}}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
   html[data-theme=light]{color-scheme:only light}html[data-theme=dark]{color-scheme:dark}
-  .theme{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:2px;gap:2px}.theme button{font:inherit;font-size:12px;font-weight:650;line-height:1;padding:7px 10px;min-height:30px;border:0;border-radius:99px;background:transparent;color:var(--muted);cursor:pointer}.theme button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.theme button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .theme{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:2px;gap:2px}.theme button{font:inherit;font-size:12px;font-weight:650;line-height:1;padding:7px 10px;min-height:30px;border:0;border-radius:99px;background:transparent;color:var(--muted);cursor:pointer}.theme button{position:relative}.theme button:after{content:"";position:absolute;inset:-7px -2px}.theme button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.theme button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -48,7 +50,7 @@
 </header>
 <main>
 <h1>سياسة الخصوصية — حارس ون <span lang="en" dir="ltr">Haris One</span></h1>
-<p class="muted">آخر تحديث: 20 ديسمبر 2026</p>
+<p class="muted">آخر تحديث: 22 ديسمبر 2026</p>
 
 <h2>من نحن وما هو التطبيق</h2>
 <p>حارس ون تطبيق يعرض محفظة استثمار <strong>تجريبية</strong> بأموال افتراضية (Paper Trading) يطوّره شركة SKY GATE EDUCATIONAL CONSULTING COMPANY. يستطيع أي شخص فتح حساب تجريبي خاص به. لا يتداول التطبيق بأموال حقيقية ولا يقدّم نصيحة مالية، ولا يربطك بأي وسيط أو حساب مصرفي. الأسعار حقيقية والأموال والأوامر وهمية بالكامل.</p>
@@ -57,21 +59,29 @@
 <p>عند الدخول بحساب Google أو Apple عبر Firebase Authentication من Google، يحفظ Firebase <strong>عنوان البريد الإلكتروني والاسم ومعرّف الحساب</strong> كما يرسلها مزوّد الدخول (وقد يكون البريد مستعاراً إن اخترت إخفاءه في Apple). وعند فتح حسابك التجريبي نحفظ باسم معرّفك:</p>
 <ul>
 <li>تاريخ فتح الحساب وآخر زيارة (لتنظيم الدور وإيقاف الحسابات الخاملة).</li>
-<li>محفظتك الافتراضية وأوامرك الوهمية وسجل قراراتها وإعدادات الحماية التي تختارها.</li>
-<li>أمر التحكم الذي تضغطه (تشغيل أو إيقاف مؤقت)، ورموز أجهزتك إن فعّلت الإشعارات.</li>
+<li>محفظتك الافتراضية وأوامرك الوهمية وسجل قراراتها وحدود الحماية المطبّقة عليها.</li>
+<li>أمر التحكم الذي تضغطه (تشغيل أو إيقاف)، ورمز جهازك من Apple إن فعّلت الإشعارات.</li>
+<li>إن استعملت بطاقة شاشة القفل أو الودجت في تطبيق iPhone: رموزها من Apple، ومفتاح لجهازك نحفظ بصمته لا نصّه.</li>
 </ul>
 <ul>
 <li>لا نستخدم أدوات تحليل أو إعلانات، ولا نتتبّعك داخل التطبيق أو بين التطبيقات والمواقع.</li>
 <li>لا نبيع بياناتك ولا نشاركها مع أي جهة سوى مزوّدي الخدمة المذكورين أدناه.</li>
 <li>لا نطلب الموقع ولا الكاميرا ولا الميكروفون ولا جهات الاتصال، ولا نطلب أي بيانات مصرفية أو مالية حقيقية.</li>
-<li>العرض التجريبي دون حساب لا يجمع أي بيانات، وبياناته وهمية بالكامل.</li>
+<li>العرض التجريبي دون حساب بياناته وهمية بالكامل ويعمل على جهازك، ولا نحفظ منه شيئاً.</li>
+</ul>
+
+<h2>ما يبقى على جهازك</h2>
+<ul>
+<li>اختيار المظهر (تلقائي أو نهاري أو ليلي) وإعداد قفل التطبيق.</li>
+<li>قفل التطبيق بالوجه أو برمز الجهاز يتم داخل iPhone، ولا يصل إلينا أي شيء من بيانات الوجه.</li>
+<li>يحفظ تطبيق iPhone آخر قراءة ليفتح بسرعة ودون اتصال. هذه النسخة مشفّرة بمفتاح في سلسلة مفاتيح الجهاز، وتُمسح عند الخروج أو تغيّر الحساب.</li>
 </ul>
 
 <h2>أين تُخزَّن البيانات ومن يقرؤها</h2>
-<p>تُعالَج هوية الدخول لدى Google (Firebase Authentication)، وتُخزَّن بيانات حسابك التجريبي في Cloud Firestore من Google داخل مساحة خاصة بك لا يقرؤها أي مستخدم آخر. يكتب محرك المحاكاة نتائج حسابك بحساب خدمة. قد يطّلع مطوّر التطبيق على بيانات الحسابات التجريبية لتشغيل الخدمة وحمايتها فقط. للمطوّر نظام تجريبي خاص به لا يراه غيره. تحدّ الخدمة عدد الحسابات التجريبية الفعّالة، والحساب الذي لا تزوره 14 يوماً يخرج من دور المحاكاة وتبقى بياناته محفوظة حتى تحذفها.</p>
+<p>تُعالَج هوية الدخول لدى Google (Firebase Authentication)، وتُخزَّن بيانات حسابك التجريبي في Cloud Firestore من Google داخل مساحة خاصة بك لا يقرؤها أي مستخدم آخر. يكتب محرك المحاكاة نتائج حسابك بحساب خدمة، ويعمل على خوادم GitHub. تصلك الإشعارات وبطاقة شاشة القفل عبر خدمة Apple للإشعارات. يُستضاف الموقع لدى Google، وقد تسجّل بيانات تقنية عن الطلبات (مثل عنوان IP ونوع المتصفح) لتشغيل الخدمة وحمايتها. قد يطّلع مطوّر التطبيق على بيانات الحسابات التجريبية لتشغيل الخدمة وحمايتها فقط. للمطوّر نظام تجريبي خاص به لا يراه غيره. تحدّ الخدمة عدد الحسابات التجريبية الفعّالة، والحساب الذي لا تزوره 14 يوماً يخرج من دور المحاكاة وتبقى بياناته محفوظة حتى تحذفها.</p>
 
 <h2>حذف حسابك</h2>
-<p>من داخل التطبيق: الحماية ← الإعدادات ← «حذف حسابي». يُحذف حساب الدخول من Firebase وتُحذف مساحة بياناتك التجريبية كاملة. ولطلب الحذف بالبريد راسلنا على info@skygateeducation.com.</p>
+<p>من داخل التطبيق: الحماية ← الإعدادات ← «حذف حسابي»، أو «حذف الحساب نهائياً» في الشاشة التي تظهر قبل أول تشغيل لحسابك. يُحذف حساب الدخول من Firebase وتُحذف محفظتك وسجلاتها وأوامرك ورمز الإشعارات. ومفتاح جهازك ورموز البطاقة والودجت يطلب تطبيق iPhone حذفها عند أول اتصال. ولطلب الحذف بالبريد راسلنا على info@skygateeducation.com.</p>
 
 <h2>الأطفال</h2>
 <p>التطبيق موجّه للبالغين ولا يجمع عمداً بيانات من الأطفال.</p>
@@ -81,7 +91,7 @@
 
 <div class="en" lang="en" dir="ltr">
 <h1>Privacy Policy — Haris One</h1>
-<p class="muted">Last updated: 20 December 2026</p>
+<p class="muted">Last updated: 22 December 2026</p>
 
 <h2>Who we are and what the app is</h2>
 <p>Haris One shows a <strong>simulated</strong> investment portfolio with virtual money (paper trading), developed by SKY GATE EDUCATIONAL CONSULTING COMPANY. Anyone can open a simulated account of their own. The app does not trade real money, does not give financial advice, and does not connect you to any broker or bank account. Prices are real; the money and the orders are entirely fictional.</p>
@@ -90,21 +100,29 @@
 <p>When you sign in with Google or Apple through Firebase Authentication, Firebase stores your <strong>email address, name and account identifier</strong> as sent by the sign-in provider (the email may be a private relay if you choose to hide it in Apple). When you open your simulated account we store, under your identifier:</p>
 <ul>
 <li>When the account was opened and when you last visited (to order the queue and pause idle accounts).</li>
-<li>Your virtual portfolio, its simulated orders, the decision log and the protection settings you choose.</li>
-<li>The control command you press (run or pause) and your device tokens if you enable notifications.</li>
+<li>Your virtual portfolio, its simulated orders, the decision log and the protection limits applied to it.</li>
+<li>The control command you press (run or stop) and your device token from Apple if you enable notifications.</li>
+<li>If you use the Lock Screen card or the widgets in the iPhone app: their Apple tokens, and a key for your device of which we keep only a hash.</li>
 </ul>
 <ul>
 <li>No analytics or advertising SDKs. We do not track you within the app or across other apps and websites.</li>
 <li>We do not sell your data or share it with anyone except the service providers named below.</li>
 <li>We do not request location, camera, microphone or contacts, and we never ask for real banking or financial details.</li>
-<li>Demo mode without an account collects no data and is entirely fictional.</li>
+<li>Demo mode without an account is entirely fictional and runs on your device; we keep nothing from it.</li>
+</ul>
+
+<h2>What stays on your device</h2>
+<ul>
+<li>Your appearance choice (automatic, light or dark) and the app lock setting.</li>
+<li>Unlocking with your face or the device passcode happens inside the iPhone. No face data reaches us.</li>
+<li>The iPhone app keeps the last reading so it opens quickly and works offline. That copy is encrypted with a key in the device keychain and is erased when you sign out or change account.</li>
 </ul>
 
 <h2>Where data is stored and who can read it</h2>
-<p>Your sign-in identity is processed by Google (Firebase Authentication). Your simulated account data is stored in Google Cloud Firestore in a space reserved for you, which no other user can read. The simulation engine writes your results with a service account. The developer may access simulated account data only to operate and protect the service. The developer also runs a private system of their own that nobody else sees. The service limits how many simulated accounts are active; an account not visited for 14 days leaves the simulation queue and its data is kept until you delete it.</p>
+<p>Your sign-in identity is processed by Google (Firebase Authentication). Your simulated account data is stored in Google Cloud Firestore in a space reserved for you, which no other user can read. The simulation engine writes your results with a service account and runs on GitHub's servers. Notifications and the Lock Screen card reach you through Apple's push service. The site is hosted by Google, which may log technical data about requests (such as IP address and browser type) to run and protect the service. The developer may access simulated account data only to operate and protect the service. The developer also runs a private system of their own that nobody else sees. The service limits how many simulated accounts are active; an account not visited for 14 days leaves the simulation queue and its data is kept until you delete it.</p>
 
 <h2>Deleting your account</h2>
-<p>In the app: Guard → Settings → "Delete my account". Your sign-in identity is deleted from Firebase and your entire simulated data space is deleted. You can also request deletion by email at info@skygateeducation.com.</p>
+<p>In the app: Guard → Settings → "Delete my account", or "Delete account permanently" on the screen shown before your account's first run. Your sign-in identity is deleted from Firebase, and your portfolio, its records, your commands and the notification token are deleted. The iPhone app asks for your device key and the card and widget tokens to be deleted the next time it connects. You can also request deletion by email at info@skygateeducation.com.</p>
 
 <h2>Children</h2>
 <p>The app is intended for adults and does not knowingly collect data from children.</p>
