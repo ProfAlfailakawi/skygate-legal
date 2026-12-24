@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /haris/
 Disallow: /lumi/
+Disallow: /faz3a/
 Sitemap: https://legal.skygateeducation.com/sitemap.xml

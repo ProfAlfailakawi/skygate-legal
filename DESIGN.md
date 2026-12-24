@@ -162,7 +162,7 @@ padding: max(10px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right
 
 **افعل**
 
-- انسخ كتلة `:root` من `lumi/index.html:11-12` كما هي عند إنشاء صفحة جديدة.
+- انسخ كتلة `:root` من `lumi/index.html:11-12` كما هي عند إنشاء صفحة جديدة (هكذا أُنشئت `faz3a/index.html` و`faz3a/terms/index.html`).
 - استعمل الرموز السبعة؛ وكل لونٍ حرفيّ تضيفه نهاراً ضع مقابله داخل كتلة الليل.
 - أبقِ الصفحة ملفاً واحداً بلا تبعيات ولا خطوط خارجية.
 - احترم `env(safe-area-inset-*)` في كل حشوة طرفية كما في `.frame` و`.bar`.
